@@ -1,0 +1,4 @@
+complete git set up
+learn branching 
+practice merge 
+Push repository to Github
