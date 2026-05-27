@@ -1,3 +1,5 @@
 Projct status :Active
 pending tasks: 3
 completed tSKS :2
+Current Sprint : Git practice sptint
+Progess percentage : 70%
