@@ -1,2 +1,4 @@
 Development team started practice
 All members completed repository setup
+New members assigned for documentation.
+Code review process initiated.
