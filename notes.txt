@@ -1,0 +1,3 @@
+Git tracks file changes efficiently.
+branches help parallel development.
+Commits store project history
