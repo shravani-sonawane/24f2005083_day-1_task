@@ -1,0 +1,4 @@
+Discussion topics:
+-Git workflow
+-banch handling
+-Conflict Resolution
