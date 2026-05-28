@@ -1,4 +1,4 @@
 Monday : git basics
 Tuesday : Branching practice
-Wednesday :Merge conflict
+Wednesday :Merge conflict Practice session
 Thursday : Github Push
